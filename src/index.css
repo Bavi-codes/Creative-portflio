@@ -1,0 +1,9 @@
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #F7F3EF;
+    color: #242424;
+  }
+}
